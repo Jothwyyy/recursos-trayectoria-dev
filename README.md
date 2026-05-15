@@ -4,7 +4,7 @@ Repositorio informativo que organiza la trayectoria de aprendizaje, documentaci�
 
 ## Objetivo
 
-Este repositorio reúne en una sola estructura los entregables más importantes del proceso formativo para que puedan consultarse como si fuera un proyecto documental publicado en GitHub.
+Este repositorio reúne en una sola estructura los entregables más importantes del proceso formativo para que puedan consultarse.
 
 Su enfoque es servir como:
 
