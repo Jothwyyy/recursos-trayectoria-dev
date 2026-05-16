@@ -1,110 +1,83 @@
 # Recursos Trayectoria Dev
 
-Repositorio informativo que organiza la trayectoria de aprendizaje, documentación técnica, evidencias, recursos visuales y materiales de apoyo construidos durante cinco fases de trabajo sobre Linux, Git, GitHub, desarrollo moderno y cloud.
+Repositorio informativo con materiales de aprendizaje, documentación técnica, recursos visuales y apoyos prácticos sobre Linux, Git, GitHub, workflows modernos y cloud.
 
 ## Objetivo
 
-Este repositorio reúne en una sola estructura los entregables más importantes del proceso formativo para que puedan consultarse.
+Esta carpeta reúne los entregables y recursos construidos durante varias fases de estudio para presentarlos de forma ordenada, navegable y reutilizable.
 
-Su enfoque es servir como:
+## Contenido
 
-- Bitácora de aprendizaje.
-- Biblioteca técnica de consulta.
-- Evidencia organizada por fases.
-- Colección de apoyos visuales reutilizables.
-- Base de referencia para futuros proyectos.
-
-## Contenido principal
-
-| Carpeta | Contenido |
+| Carpeta o archivo | Descripción |
 |---|---|
-| `docs/` | Notas, documentación, glosarios, troubleshooting, workflows y recursos visuales. |
-| `evidencias/` | Documentación técnica organizada por fase. |
-| `recursos/` | Biblioteca técnica, snippets y cheatsheets de apoyo. |
-| `repositorios-funcionales/` | Referencias visuales relacionadas con repositorios y trabajo colaborativo. |
+| `documentacion/` | Documentación técnica y análisis por fase. |
+| `devnotes/` | Notas personales y aprendizajes relevantes. |
+| `workflows/` | Flujos de trabajo documentados. |
+| `troubleshootings/` | Problemas encontrados y soluciones aplicadas. |
+| `glorarios/` | Glosarios temáticos en PDF. |
+| `recursos-visuales/` | Comparativas, infografías, mapas mentales y resúmenes visuales. |
+| `cheatsheets/` | Guías visuales de consulta rápida. |
+| `repositorios-funcionales/` | Referencias visuales sobre estructura de repositorios. |
+| `BIBLIOTECA_TECNICA_Recursos_Consultados.md` | Biblioteca técnica con fuentes y referencias. |
+| `SNIPPETS_Comandos_y_Flujos.md` | Snippets reutilizables de comandos y flujos. |
+| `WORKSPACE-TECNICO.png` | Recurso visual complementario del workspace. |
 
-## Navegación rápida
+## Organización temática
 
-- [Índice general](./docs/INDICE.md)
-- [Ruta de aprendizaje](./docs/RUTA-DE-APRENDIZAJE.md)
-- [Recursos de apoyo](./recursos/README.md)
-- [Evidencias por fase](./evidencias/README.md)
-- [Referencias visuales de repositorios](./repositorios-funcionales/README.md)
+### Fundamentos
 
-## Recorrido por fases
+- Linux, UNIX y terminal.
+- WSL y entorno de desarrollo.
+- Git y control de versiones.
+- Arquitecturas modernas
+- Cloud Computing y AWS
 
-### Fase 1. Linux, UNIX, terminal y entorno
+### Colaboración y documentación
 
-Incluye resúmenes, glosario, troubleshooting, devnotes y documentación técnica base para comprender el entorno de desarrollo.
+- GitHub y repositorios.
+- Workflows de trabajo.
+- Documentación profesional.
 
-### Fase 2. Git y control de versiones
+### Desarrollo moderno
 
-Reúne workflows iniciales, conceptos fundamentales, glosario Git y aprendizajes sobre versionamiento.
+- React, Astro y Next.js.
+- Supabase y stack tecnológico moderno.
+- Jamstack y arquitecturas web actuales.
 
-### Fase 3. GitHub y colaboración profesional
+### Cloud
 
-Contiene análisis, notas y materiales vinculados con repositorios, documentación profesional y flujos colaborativos.
+- Cloud Computing.
+- AWS y servicios principales.
+- Infraestructura y comparativas técnicas.
 
-### Fase 4. Desarrollo moderno y arquitectura web
-
-Agrupa documentación sobre React, Astro, Next.js, Supabase, Jamstack y workflows modernos de desarrollo.
-
-### Fase 5. Cloud Computing y AWS
-
-Presenta investigación sobre servicios cloud, arquitecturas modernas, comparativas y conceptos de infraestructura.
-
-## Estructura del repositorio
+## Estructura general
 
 ```text
 recursos-trayectoria-dev/
-├── docs/
-│   ├── INDICE.md
-│   ├── RUTA-DE-APRENDIZAJE.md
-│   ├── devnotes/
-│   ├── documentacion/
-│   │   └── resumenes-complementarios/
-│   ├── glosarios/
-│   ├── recursos-visuales/
-│   │   ├── comparativas/
-│   │   ├── infografias/
-│   │   └── mapas-mentales/
-│   ├── troubleshooting/
-│   └── workflows/
-├── evidencias/
-│   ├── README.md
-│   ├── fase-1/
-│   ├── fase-2/
-│   ├── fase-3/
-│   ├── fase-4/
-│   └── fase-5/
-├── recursos/
-│   ├── README.md
-│   ├── biblioteca-tecnica/
-│   ├── cheatsheets/
-│   └── snippets/
-└── repositorios-funcionales/
-    └── README.md
+├── documentacion/
+├── devnotes/
+├── workflows/
+├── troubleshootings/
+├── glorarios/
+├── recursos-visuales/
+│   ├── comparativas/
+│   ├── infografias/
+│   ├── mapas-mentales/
+│   └── resumenes/
+├── cheatsheets/
+├── repositorios-funcionales/
+├── BIBLIOTECA_TECNICA_Recursos_Consultados.md
+├── SNIPPETS_Comandos_y_Flujos.md
+└── WORKSPACE-TECNICO.png
 ```
 
-## Cómo usar este repositorio
+## Uso recomendado
 
-1. Comienza por el [índice general](./docs/INDICE.md).
-2. Recorre la [ruta de aprendizaje](./docs/RUTA-DE-APRENDIZAJE.md) para entender la secuencia de estudio.
-3. Consulta `docs/` para teoría, glosarios, notas y troubleshooting.
-4. Revisa `evidencias/` para ver entregables concretos por fase.
-5. Usa `recursos/` como apoyo rápido para repaso y reutilización.
+1. Revisa `documentacion/` para el contenido principal por fase.
+2. Consulta `devnotes/` para aprendizajes y observaciones personales.
+3. Usa `troubleshootings/` y `SNIPPETS_Comandos_y_Flujos.md` como apoyo práctico.
+4. Apóyate en `recursos-visuales/` y `cheatsheets/` para repaso rápido.
 
-## Alcance del material
+## Nota
 
-Los archivos incluidos abarcan:
-
-- Resúmenes en PDF.
-- Glosarios temáticos.
-- Notas personales y aprendizajes.
-- Documentación técnica en Markdown.
-- Infografías, mapas mentales y comparativas.
-- Cheatsheets y snippets reutilizables.
-
-## Nota de organización
-
-La estructura actual parte de los archivos originales de `entregables-finales`, reorganizados para darles una presentación más clara, navegable y cercana a un repositorio informativo de GitHub.
+Este README describe la estructura actual de la carpeta tal como está organizada en este momento.
